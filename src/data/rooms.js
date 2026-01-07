@@ -1,0 +1,42 @@
+export const allRooms = [
+    {
+        id: 1,
+        name: "Deluxe Suite",
+        type: "Suite",
+        description: "Spacious suite with king-size bed, city view, and premium amenities.",
+        image: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+        price: "$299/night",
+    },
+    {
+        id: 2,
+        name: "Executive Room",
+        type: "Executive",
+        description: "Elegant room with modern furniture and all essential comforts.",
+        image: "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+        price: "$199/night",
+    },
+    {
+        id: 3,
+        name: "Presidential Suite",
+        type: "Suite",
+        description: "Luxury suite with private balcony, spacious living area, and premium services.",
+        image: "https://www.oyorooms.com/travel-guide/wp-content/uploads/2020/03/Luxury-Rooms-Metropolitan-Jaipur-2-2-scaled.jpg",
+        price: "$499/night",
+    },
+    {
+        id: 4,
+        name: "Standard Room",
+        type: "Standard",
+        description: "Comfortable room with modern amenities and cozy interior.",
+        image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=80",
+        price: "$149/night",
+    },
+    {
+        id: 5,
+        name: "Royal Suite",
+        type: "Suite",
+        description: "Expansive suite with luxury furnishings and panoramic views.",
+        image: "https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&fit=crop&w=1200&q=80",
+        price: "$599/night",
+    },
+];

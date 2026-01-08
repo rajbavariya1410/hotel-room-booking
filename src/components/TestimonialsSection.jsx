@@ -73,7 +73,7 @@ export default function TestimonialsSection() {
             Book your stay at Empire Grand Hotel and indulge in the ultimate luxury experience.
           </p>
           <a
-            href="/rooms"
+            href="/booking"
             className="inline-block px-8 py-4 rounded-full bg-gradient-to-r from-yellow-400 to-yellow-500 text-black font-semibold hover:scale-105 transition"
           >
             Book Now
@@ -84,3 +84,4 @@ export default function TestimonialsSection() {
     </section>
   );
 }
+
